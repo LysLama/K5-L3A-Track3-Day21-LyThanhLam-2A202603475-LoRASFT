@@ -4,7 +4,7 @@ Tên nhóm: Cá nhân (Lý Thanh Lâm) · Lớp: L3A · Repo: K5-L3A-Track3-Day2
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Lý Thanh Lâm (trưởng nhóm) | 2A202603475 | Thực hiện toàn bộ CP1–CP4, export GGUF và viết báo cáo | sẽ nộp sau khi push |
+| 1 | Lý Thanh Lâm (trưởng nhóm) | 2A202603475 | Thực hiện toàn bộ CP1–CP4, export GGUF và viết báo cáo | có |
 
 # Cá nhân
 
